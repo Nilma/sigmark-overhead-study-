@@ -1,5 +1,3 @@
-Yes! Here it is in proper .md format (you can copy/paste directly into a file named README.md):
-
 # overhead-sigmark-study
 
 This project contains an experimental setup and analysis pipeline for measuring **overhead/energy consumption** during **Sigmark message sequences**, using **Siglent power measurements** as the data source.
